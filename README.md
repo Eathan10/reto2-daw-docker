@@ -1,4 +1,4 @@
-# Reto 2: De localhost a producción en la nube
+# Reto 2: Ejercicio Docker + Open Nebula
 
 **Despliegue de Aplicaciones Web**
 Eathan Garzon
